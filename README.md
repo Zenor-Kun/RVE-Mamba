@@ -4,8 +4,8 @@ RVE-Mamba investigates reliability-aware audio-visual evidence modeling for mult
 
 This paper is currently under review at **Neurocomputing**.
 
-- [ ] **2026.10.23 Release Core Model Definitions.**
-- [ ] **2026.10.28 Release SEF, ESP, and VEF Code.**
+- [x] **2026.10.23 Release Core Model Definitions.**
+- [x] **2026.10.28 Release SEF, ESP, and VEF Code.**
 - [ ] **2026.12.02 Release ACEF, CoSSM, and EnSSM Code.**
 - [ ] **2027.01.06 Release Data Processing and Training Code.**
 - [ ] **2027.02.10 Release Full Reproduction Package and Trained Models.**
